@@ -8,7 +8,8 @@ Each plan is its own standalone doc. Everything here is researched and cited —
 
 | # | Plan | Status | Doc |
 |---|------|--------|-----|
-| 1 | **slippi-ai bot** — run the existing Melee AI locally, then train my own | Repo cloned at `~/repos/slippi-ai`; not yet run | [01-slippi-ai-bot.md](./01-slippi-ai-bot.md) |
+| 1 | **slippi-ai bot** — run the existing Melee AI locally, then train my own | ✅ **Running** — cracked Fox bot working vs my Falcon | [01-slippi-ai-bot.md](./01-slippi-ai-bot.md) |
+| 1+ | **Local setup playbook** — exact working commands, agent catalog, mods (UnclePunch/20XX/textures) | ✅ **Set up & verified** | [04-melee-playbook.md](./04-melee-playbook.md) |
 | 2 | **Modding survey** — what can actually be modded across all Smash games, and the best base for *custom characters* | Research done; no build started | [02-modding-options.md](./02-modding-options.md) |
 | 3 | **100-Man Melee** — the "everyone in one arena" idea | Feasibility researched; reality-check inside | [03-100-man-melee.md](./03-100-man-melee.md) |
 
